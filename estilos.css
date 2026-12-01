@@ -134,19 +134,20 @@ html{
     color: white;
 }
 
-h4 {
-    font-weight: 300;
-    text-align: center;
-    color: var(--blanco);
-    letter-spacing: 0.7px
-}
-
 h6 {
     font-size: 16px;
     font-weight: 300;
     text-align: center;
     color: var(--blanco);
     letter-spacing: 0.7px
+}
+
+h4 {
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+    color: var(--blanco);
+    letter-spacing: 0.8px
 }
 
 /* Responsive */
