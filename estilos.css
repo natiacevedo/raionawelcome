@@ -17,15 +17,18 @@ html{
     scroll-padding-top: 100px;
 }
 
+
 /* Welcome Page */
 
 .welcome {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
+    min-height: 100dvh;
     background: url("img/peugeot.jpg") center center / cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 25px;
 }
 
 .overlay {
@@ -38,46 +41,183 @@ html{
     position: relative;
     color: white;
     z-index: 2;
+    width: 100%;
+    max-width: 380px;
+    font-family: 'Poppins', sans-serif;
 }
 
+/* Logo */
+
 .logo {
-    width: 180px;
+    width: 200px;
+    max-width: 80%;
+    margin-bottom: 30px;
+}
+
+/* Datos de contacto */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.contact-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.contact-info i {
+    font-size: 21px;
+    width: 24px;
+    text-align: center;
+}
+
+.contact-info a:hover {
+    color: var(--naranja);
+}
+
+/* Selector de país */
+
+.country-selector {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
 }
 
 .btn-country {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 15px 40px;
-    font-size: 18px;
+    flex: 1;
+    min-width: 0;
+    padding: 13px 10px;
+    font-size: 16px;
     font-weight: 500;
     border-radius: 50px;
     text-decoration: none;
     transition: 0.3s ease;
-    min-width: 220px;
+    color: white;
 }
 
 .uy {
-    background-image: 
+    background-image:
         linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
         url("img/uruguay2.jpg");
     background-size: cover;
     background-position: top;
     background-repeat: no-repeat;
-    color: white;
 }
 
 .ar {
-    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(img/argentina2.jpg);
-    background-size: cover;        /* Que cubra todo el botón */
-    background-position: center;   /* Centrada */
-    background-repeat: no-repeat;  /* Que no se repita */
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("img/argentina2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     background-color: #74ACDF;
-    color: white;
 }
 
 .btn-country:hover {
     transform: translateY(-3px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.3);
     color: white;
+}
+
+h4 {
+    font-weight: 300;
+    text-align: center;
+    color: var(--blanco);
+    letter-spacing: 0.7px
+}
+
+h6 {
+    font-size: 16px;
+    font-weight: 300;
+    text-align: center;
+    color: var(--blanco);
+    letter-spacing: 0.7px
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .content {
+        max-width: 320px;
+    }
+
+    .logo {
+        width: 180px;
+        margin-bottom: 25px;
+    }
+
+    .contact-info {
+        margin-bottom: 30px;
+    }
+
+    .contact-info a {
+        font-size: 14px;
+    }
+
+    .country-selector {
+        gap: 12px;
+    }
+
+    .btn-country {
+        font-size: 15px;
+        padding: 12px 8px;
+    }
+}
+
+.welcome {
+    position: relative;
+    min-height: 100dvh;
+    padding-bottom: 80px;
+}
+
+.franchise-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: var(--negro);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.franchise-footer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    transition: opacity 0.3s ease;
+}
+
+.franchise-footer a:hover {
+    opacity: 0.8;
+}
+
+.franchise-footer i {
+    font-size: 20px;
+    line-height: 1;
+    margin: 0;
 }
